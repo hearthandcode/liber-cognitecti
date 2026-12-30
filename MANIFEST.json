@@ -1,0 +1,204 @@
+{
+  "cuts": [
+    {
+      "action": "replace-with-generated-neutral-workspace",
+      "id": "CUT-01",
+      "path": "Cargo.toml",
+      "reason": "The house workspace carries private URLs, authors, a mixed-license house surface and member globs that are not part of this vertical."
+    },
+    {
+      "action": "not-included",
+      "id": "CUT-02",
+      "path": ".hc-build/siblings",
+      "reason": "The declared sibling repositories are house-only build dependencies. The neutral slice has no sibling build."
+    },
+    {
+      "action": "excluded-not-in-minimal-closure",
+      "id": "CUT-03",
+      "path": "crates/hecate-runtime-composer/src/kernel_home.rs",
+      "reason": "It names and projects the house kernel home. The neutral CLI accepts an explicit kernel root instead."
+    },
+    {
+      "action": "replaced-by-neutral-kernel-build.rs",
+      "id": "CUT-04",
+      "path": "crates/hecate-runtime-composer/src/bin/build-kernel-bundle.rs",
+      "reason": "The original binary defaults to a house kernel path and prints house-specific clause names. The neutral CLI requires an explicit root or PROJECTION_KERNEL_ROOT."
+    },
+    {
+      "action": "excluded-not-in-minimal-closure",
+      "id": "CUT-05",
+      "path": "crates/hecate-runtime-composer/src/bin/project-kernel-home.rs",
+      "reason": "It projects a house kernel-home directory and is not needed to compile a user-supplied root."
+    },
+    {
+      "action": "excluded-not-in-minimal-closure",
+      "id": "CUT-06",
+      "path": "crates/hecate-runtime-composer/src/bin/recompile-oracle.rs",
+      "reason": "It belongs to the house parity-oracle workflow, not to this user's first kernel compilation."
+    },
+    {
+      "action": "replaced-by-neutral-lib.rs",
+      "id": "CUT-07",
+      "path": "crates/hecate-runtime-composer/src/lib.rs",
+      "reason": "The original library declares the whole house composer and vendored fixture pins. The neutral library exposes only the six compiler/validator modules in this vertical."
+    },
+    {
+      "action": "replaced-by-neutral-package-manifest",
+      "id": "CUT-08",
+      "path": "crates/hecate-runtime-composer/Cargo.toml",
+      "reason": "The original manifest inherits the house workspace. The generated manifest names only this package and four published dependencies."
+    },
+    {
+      "action": "excluded-not-in-minimal-closure",
+      "id": "CUT-09",
+      "path": "crates/hecate-runtime-composer/src/{deploy_gateway,discovery,measure,operator,profiles,store,tokenizer,provenance}.rs",
+      "reason": "These modules are outside the compile-and-validate dependency closure and would broaden the first useful user slice."
+    },
+    {
+      "action": "excluded-not-in-minimal-closure",
+      "id": "CUT-10",
+      "path": "crates/hecate-runtime-composer/tests and examples",
+      "reason": "House parity fixtures and developer examples are not required for the neutral fixture's compile-and-validate proof."
+    },
+    {
+      "action": "not-shipped-initialized-at-runtime",
+      "id": "CUT-11",
+      "path": "kernel-fixture (the shipped starter root)",
+      "reason": "A shipped catalog carries a literal source digest of a shipped module. The starter root is created by `kernel-build init`, which computes that digest from the file it writes, so the projected bytes carry no digest at all."
+    },
+    {
+      "action": "replace-with-neutral-locked-closure",
+      "id": "CUT-12",
+      "path": "Cargo.lock",
+      "reason": "Only the active registry-package closure is retained; inactive optional dependencies are excluded. House workspace entries are absent, exact locked versions are preserved, and no yanked-version re-resolution is required."
+    }
+  ],
+  "files": [
+    {
+      "origin": "derived-source",
+      "path": "crates/agentic-kernel-slice/src/bundle_validate.rs",
+      "sha256": "b7b75290e610287142e58fbe7eaee097177c70f164174897857fbdb465fdd268",
+      "source_path": "crates/hecate-runtime-composer/src/bundle_validate.rs"
+    },
+    {
+      "origin": "derived-source",
+      "path": "crates/agentic-kernel-slice/src/canonical.rs",
+      "sha256": "e652dc572139d67af3bdd80c83ee5064a94d2c9b9664298dca4cc682e04a85b9",
+      "source_path": "crates/hecate-runtime-composer/src/canonical.rs"
+    },
+    {
+      "origin": "derived-source",
+      "path": "crates/agentic-kernel-slice/src/compiler.rs",
+      "sha256": "fbb036c41401d93de6c94ffffe1782e22b311b842080b3acbfa97912d8659637",
+      "source_path": "crates/hecate-runtime-composer/src/compiler.rs"
+    },
+    {
+      "origin": "derived-source",
+      "path": "crates/agentic-kernel-slice/src/contracts.rs",
+      "sha256": "7f8767da1e0443c04ac97b3e8e613961e3c60955a7ee01c73896b6a09d76c6f9",
+      "source_path": "crates/hecate-runtime-composer/src/contracts.rs"
+    },
+    {
+      "origin": "derived-source",
+      "path": "crates/agentic-kernel-slice/src/module_interfaces.rs",
+      "sha256": "81dcd9be0ccd2df1a6fcc8e22d4a540d96493085217502294b8d74983813c8f4",
+      "source_path": "crates/hecate-runtime-composer/src/module_interfaces.rs"
+    },
+    {
+      "origin": "derived-source",
+      "path": "crates/agentic-kernel-slice/src/validate.rs",
+      "sha256": "af472127f391aabf76efad35729693fb9966e9eb6065bbc7a5fec9dc67a129e8",
+      "source_path": "crates/hecate-runtime-composer/src/validate.rs"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "Cargo.lock",
+      "sha256": "a209cfa2f9c2bbbe27adb624676c00086070bd67c2dcc098d64a6cd3c0a0eb8c"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "Cargo.toml",
+      "sha256": "dce0519bd8f18946f136810aa9b46cfd3b33ab03f1b280a0f11962b938dc000e"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "LICENSE",
+      "sha256": "d4fdc05c56831d21a44d26f5fe7e3a7c7556f9cf3e2df64ad6d08f7ee2778291"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "NOTICE",
+      "sha256": "b7ff69be6fb1f4dfc61a9b1c6142a1cb8a9c59c99a03605f23427f4432a5d555"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "README.md",
+      "sha256": "502e3418bca02c38358b0b791037a47a32074c7ead4f3604be699803801db9c7"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "crates/agentic-kernel-slice/Cargo.toml",
+      "sha256": "9c153875e0cf3d00ab1d677f2b642beea0f5730acc3d7abaf532f3de144dd86a"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "crates/agentic-kernel-slice/src/bin/kernel-build.rs",
+      "sha256": "924928eb88823cbf81f587c527809edbf8bda1dc6259ec2d3d6584dac691a9df"
+    },
+    {
+      "origin": "authored-for-projection",
+      "path": "crates/agentic-kernel-slice/src/lib.rs",
+      "sha256": "1c7c5295c93fb84e1f62d34d21e154df72c20e48fcc560854305e24812e5059d"
+    },
+    {
+      "origin": "authored-public",
+      "path": "docs/BUILD.md",
+      "sha256": "449da33d1af05bf3c69a6c3c39b3983f17f6549976d940be3cb13c03f59b37c3",
+      "source_path": "docs/public/early-release/BUILD.md"
+    },
+    {
+      "origin": "authored-public",
+      "path": "docs/INSTALL.md",
+      "sha256": "fcd6c877d7b8b95a6f843d49dad921547ad8c86c46585afd1537707246eea03f",
+      "source_path": "docs/public/early-release/INSTALL.md"
+    },
+    {
+      "origin": "authored-public",
+      "path": "LICENSES.md",
+      "sha256": "ae34affa873840d7d74aa3af6e1620ffd7790ada64a99fce7bb7e5c5ebc1c0d5",
+      "source_path": "docs/public/early-release/LICENSES.md"
+    },
+    {
+      "origin": "authored-public",
+      "path": ".github/workflows/build.yml",
+      "sha256": "6995ecfcb6620c66fe457d7c7c374dbc288a54901419141060ff84de4b56d778",
+      "source_path": "docs/public/early-release/ci/build.yml"
+    },
+    {
+      "origin": "authored-public",
+      "path": "rust-toolchain.toml",
+      "sha256": "b9c8d2d59f6f46474c0cfa0b8b77bea21d94fc73a30ad93d5bf6385c422197d2",
+      "source_path": "docs/public/early-release/rust-toolchain.toml"
+    },
+    {
+      "origin": "authored-public",
+      "path": "RELEASE-NOTES.md",
+      "sha256": "7e9ec755994f1fa2914778a12bcb908c83a773b32010864f7092d30e807ab3ff",
+      "source_path": "docs/public/early-release/RELEASE-NOTES.md"
+    }
+  ],
+  "licence": {
+    "copyright": "Copyright (c) 2026 Scott Rallya (Hearth & Code)",
+    "file": "LICENSE",
+    "sha256": "d4fdc05c56831d21a44d26f5fe7e3a7c7556f9cf3e2df64ad6d08f7ee2778291",
+    "source_path": "LICENSE-HOUSE",
+    "spdx": "LicenseRef-Hearth-Code-Kernel-License-1.0",
+    "title": "THE HEARTH & CODE KERNEL LICENSE 1.0",
+    "transformation": "none: the shipped licence is byte-identical to the house's sealed text"
+  },
+  "repository_created": false,
+  "schema": "hcc.public-projection.vertical-slice-manifest.v1",
+  "slice": "kernel-composer-v1",
+  "source_commit": "f7e4a9b59d4ca99165fa895148b694be5f9a3827",
+  "source_provenance_commit": "720530cc"
+}

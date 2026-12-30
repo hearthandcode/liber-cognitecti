@@ -1,0 +1,134 @@
+THE HEARTH & CODE KERNEL LICENSE 1.0
+Version 1.0 — sealed by the Weaver (Scott Rallya) on 2026-12-24.
+The standard licence of Hearth & Code: https://hearthandcode.dev/kernel/license/
+
+Copyright (c) 2026 Scott Rallya (Hearth & Code). All rights reserved except as
+expressly granted below.
+
+
+PREAMBLE
+
+This licence applies to the Hearth & Code Runtime Kernel — its module texts,
+catalog, selection and schemas — and to any other work of Hearth & Code that
+carries a notice saying it is licensed under this licence.
+
+Hearth & Code is an independent research studio. It releases the kernel as an
+open layer: anyone may read it, run it, learn from it, copy it, adapt it. The
+one condition the house cares about is this: a system that incorporates the
+kernel is open source too. Software that stays closed may not take the kernel
+in without asking.
+
+This is a source-available licence, not an OSI-approved open-source licence:
+the field-of-use condition in §3.3 is what takes it outside the Open Source
+Initiative's definition.
+
+
+1. DEFINITIONS
+
+1.1 "The Work" means the Hearth & Code Runtime Kernel — the module texts
+    (AGENTS.compact and the modules that compose it), the catalog, the
+    selection and the schemas — and any other work that carries a notice
+    saying it is licensed under this licence.
+
+1.2 "You" means any person or organisation exercising the rights granted by
+    this licence.
+
+1.3 "Adaptation" means a modification, translation, abridgement, rearrangement
+    or other derivative of the Work's text.
+
+1.4 "System" means any software, agent, service, model prompt or product that
+    incorporates the Work in whole or in part, verbatim or as an Adaptation.
+
+1.5 "OSI-approved open-source licence" means a licence the Open Source
+    Initiative has approved and which is listed as such at
+    https://opensource.org/licenses at the time of the grant.
+
+
+2. THE GRANT
+
+Subject to the conditions in §3, Hearth & Code grants You a worldwide,
+royalty-free, non-exclusive, irrevocable right to read, run, copy, adapt and
+distribute the Work for any purpose, including commercial purposes.
+
+
+3. CONDITIONS
+
+3.1 Attribution.
+    You must give appropriate credit — "Hearth & Code — the Hearth & Code
+    Runtime Kernel" — include a link to this licence, link to
+    https://hearthandcode.dev/kernel/ where practical, and state what you
+    changed. You must not suggest that Hearth & Code endorses you or your
+    System.
+
+3.2 ShareAlike.
+    An Adaptation of the Work's text must be licensed under this same licence.
+    This clause applies to copies and adaptations of the text, not to an
+    independent reimplementation of the ideas it expresses.
+
+3.3 Open-source implementers only.
+    A System that incorporates the Work — in whole or in part, verbatim or as
+    an Adaptation — must itself be released under an OSI-approved open-source
+    licence. A System that is not open source may not incorporate the Work
+    without a separate written licence from Hearth & Code.
+
+3.4 Commercial use respects the terms.
+    Commercial use is permitted when conditions 3.1–3.3 are met. A closed or
+    otherwise non-open-source product that wishes to use the Work must request
+    a separate written licence from Hearth & Code at hello@hearthandcode.dev.
+
+3.5 No additional restrictions.
+    You may not impose digital rights management, legal terms or technical
+    measures that narrow the permissions this licence grants.
+
+
+4. TERMINATION
+
+4.1 If You breach any condition of this licence, the rights granted to You
+    terminate.
+4.2 The rights are reinstated automatically if You cure the breach within
+    thirty (30) days of receiving written notice of it.
+4.3 On termination You must stop distributing the Work and any System
+    incorporating it, except that You may remain in compliance by satisfying
+    conditions 3.1–3.3.
+
+
+5. NO WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS
+IN THE WORK.
+
+
+6. OTHER RIGHTS
+
+6.1 No trademark or service mark licence is granted other than as necessary to
+    exercise the rights in §2 and to provide the attribution in §3.1.
+6.2 No patent licence is granted, except to the extent necessary to exercise
+    the rights in §2.
+6.3 This licence does not apply to third-party material contained in or
+    distributed with the Work — dependencies, retained sources, quotations,
+    fonts or media — which remain under their own terms. The copyright notice
+    and attribution of others must be preserved where the Work carries them.
+
+
+7. ACCEPTANCE
+
+Exercising any right granted by this licence means You accept its terms. This
+licence is the whole agreement about the Work, and it supersedes any prior
+or contemporaneous understanding about the same subject.
+
+
+8. VERSIONS
+
+Hearth & Code may publish later versions of this licence. You may distribute
+the Work under this version or any later version of the same licence; an
+Adaptation must state which version it uses.
+
+
+THE HEARTH & CODE KERNEL LICENSE 1.0 — sealed by the Weaver, 2026-12-24.
+Not legal advice; the authoritative public text lives at
+https://hearthandcode.dev/kernel/license/ and in this repository's LICENSE.

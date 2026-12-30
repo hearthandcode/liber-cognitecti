@@ -1,0 +1,26 @@
+Hearth & Code - the Hearth & Code Runtime Kernel
+
+This product is distributed under the Hearth & Code Kernel License 1.0. The
+full licence text is in LICENSE, and the authoritative copy lives at
+
+    https://hearthandcode.dev/kernel/license/
+
+ATTRIBUTION (licence section 3.1)
+
+If you redistribute this work, or a system that incorporates it, you must
+give the credit above, include a link to the licence, and state what you
+changed.
+
+WHAT WAS CHANGED
+
+This tree is a standalone slice derived from the development harness at commit 720530cc. Six compiler and validator modules were carried over; the workspace manifest, the library, the command-line tool, the documentation and the CI definition were written for this distribution.
+
+Copyright (c) 2026 Scott Rallya (Hearth & Code)
+
+SCOPE AND NON-CLAIMS
+
+This tree is a projection: every shipped file is recorded, with its source
+path and digest, in MANIFEST.json. It is offered as it stands, without
+warranty of any kind. No private kernel, persona, corpus, charter or receipt
+is included in it, and the tool that produced it created no repository, no tag
+and no release.
