@@ -13,7 +13,7 @@ changed.
 
 WHAT WAS CHANGED
 
-This tree is a standalone slice derived from the development harness at commit 720530cc. Six compiler and validator modules were carried over; the workspace manifest, the library, the command-line tool, the documentation and the CI definition were written for this distribution.
+This tree is a standalone slice derived from the development harness at commit f7e4a9b5 (main, 2026-12-30; pinned by T-ORCH-563.03 — the cockpit re-derives and re-pins at the merge commit after landing). Six compiler and validator modules were carried over; the workspace manifest, the library, the command-line tool, the documentation and the CI definition were written for this distribution.
 
 Copyright (c) 2026 Scott Rallya (Hearth & Code)
 

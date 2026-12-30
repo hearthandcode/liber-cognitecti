@@ -4,6 +4,11 @@ The first public release of this repository. It is small on purpose: one crate, 
 binary, one job — compile a kernel root you wrote, and check that the bundle it
 produces is valid.
 
+**Source revision:** derived from `liber-cognitecti-harness` at `f7e4a9b5` (main,
+2026-12-30). The derivation commit is recorded in the slice configuration
+(`scripts/projection.vertical-slice.v1` → `source_provenance_commit`); the cockpit
+re-derives and re-pins at the merge commit after this lands (T-ORCH-563.03, P9).
+
 ## What is here
 
 - `agentic-kernel-slice` — one Rust crate: a library, plus the `kernel-build`
